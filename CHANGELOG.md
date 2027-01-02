@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.33.1] - 2027-01-02
+
+### Security
+
+- Lockfile updates only, the published code is unchanged: `js-yaml` 4.3.3 (GHSA-2xrw-5p2q-h55j, through `openapi-typesafe`), and `minimatch`, `glob`, `js-beautify` and `editorconfig` in the development tooling. A fresh install of 0.33.0 already resolves the fixed `js-yaml`.
+
 ## [0.33.0] - 2027-01-01
 
 ### Changed
